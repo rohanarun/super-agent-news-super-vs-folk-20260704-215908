@@ -1,0 +1,29 @@
+{
+  "citations": [
+    "[techcrunch.com](https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/)",
+    "[the-decoder.com](https://the-decoder.com/metas-ai-agent-push-is-moving-slower-than-zuckerberg-planned/)",
+    "[aol.com](https://www.aol.com/articles/exclusive-zuckerberg-says-ai-agent-201123000.html)",
+    "[siliconangle.com](https://siliconangle.com/2026/07/02/mark-zuckerberg-says-metas-agentic-ai-efforts-arent-progressing-fast-hed-hoped/)",
+    "[blog.google](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjllUkZKb0szb0oyXzd5NnNVdGlQZk9PYmNkWlQyU3VkdGpNNGFhaVVoRGdOaFB1dDNRbUVrMWRzdFRnc3JBZlZZUThFeHdjQTljTW1oVnJPU1p6MDU2b2lZQ2tsV0I5Q2NSeWdhd09FV0plYTB3NmdTRlZVbHlQQ3gzazZpOVYzMWV4QjQ4S0xnT0tickhIZVMzcTVWMjVOQ2xpS2dOZTFXUms4LTJ0Y2s0YU0?oc=5)",
+    "[digitaltrends.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOallsZ3pXcjZ3MU1oLVF1M3pxeDFJbVdUWDRjRzJtcEdJWUdYUXozVjBLMmYyNUFiTXh3TWVTMWszSDBMMDUyaWQ0b3ZiSW9VcnRBRmJiR0ZCN3NsQVplNGM4eTBIZjBVak5FVUNUdkgtRE1jbWVQUkRnb1J2ZFlPME84aEFmWF8tby1EZ2dxVFhSSHpWbHV0TFkweXBCSlctY3NyRlFaVXVzc2Iz?oc=5)"
+  ],
+  "design_plan": "rng=42; hero_math=maxWidth1120->2.3lines; AIDA=pass; bento_density=grid-auto-flow:dense verified; label_sweep=competitors mentioned; button_contrast=ink/white pass",
+  "generated_at": "2026-07-04T21:59:14.720681+00:00",
+  "headline": "Super vs Folk \u2014 personal AI agents for real computer work",
+  "site_brief": {
+    "audience": "people comparing Super with Folk",
+    "competitor": "Folk",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Folk. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Folk AI agent",
+      "Folk AI assistant",
+      "Folk automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-folk",
+    "title": "Super vs Folk"
+  },
+  "summary": "A fair comparison of Super and Folk for people evaluating personal AI agents. Folk fits lightweight automation and niche tools; Super is built for agents that actually operate computers and reuse a computer-use cache so repeated workflows get faster and cheaper over time. We also place both products in the wider landscape with ChatGPT, Gemini, Grok, Siri, and Orchids, citing recent reporting on where agentic AI is \u2014 and isn\u2019t \u2014 progressing."
+}
